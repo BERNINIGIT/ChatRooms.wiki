@@ -36,7 +36,7 @@ Click on **Click here to confirm your account **afterwards.
 4. Open a new inPrivate window in your browser, enter this address: https://localhost:44388/, and repeat steps 1-3. Now you should see the message reflected in both screens.
 ![image](https://user-images.githubusercontent.com/33702030/160706443-bcde6a1e-74dc-48a5-9152-67c643efb0cd.png)
 
-5. In any of the chatting screens enter /stock=aapl.us. Now a **Stock Bot** user should throw the message: **AAPL.US quote is $[some number] per share** reflected in both chatting screens.
+5. In any of the chatting screens enter **/stock=aapl.us**. Now a **Stock Bot** user should throw the message: **AAPL.US quote is $[some number] per share** reflected in both chatting screens. Try replacing **aapl.us** with some other quote id.
 ![image](https://user-images.githubusercontent.com/33702030/160707026-95b1f3bb-a498-4f71-b96b-88adfcf97402.png)
 
 
