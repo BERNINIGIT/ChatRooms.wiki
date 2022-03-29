@@ -33,10 +33,12 @@ Click on **Click here to confirm your account **afterwards.
 2. Login to the screen. Click on **Login** menu. In **Log In** screen provide **Email** and **Password** and click on **Log in**.
 ![image](https://user-images.githubusercontent.com/33702030/160704974-67f82319-27f6-4689-92ad-c5238a27c516.png)
 3. Now in the main screen you can see a **Message** input. Enter some text and click on **Submit**. You should see your message appearing below.
-4. Open a new inPrivate window in your browser and repeat steps 1-3. Now you should see the message reflected in both screens.
+4. Open a new inPrivate window in your browser, enter this address: https://localhost:44388/, and repeat steps 1-3. Now you should see the message reflected in both screens.
 ![image](https://user-images.githubusercontent.com/33702030/160706443-bcde6a1e-74dc-48a5-9152-67c643efb0cd.png)
 
-5. 
+5. In any of the chatting screens enter /stock=aapl.us. Now a **Stock Bot** user should throw the message: **AAPL.US quote is $[some number] per share** reflected in both chatting screens.
+![image](https://user-images.githubusercontent.com/33702030/160707026-95b1f3bb-a498-4f71-b96b-88adfcf97402.png)
+
 
 Future features:
 * Allow users to send messages in more than one chat room.
